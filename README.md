@@ -84,27 +84,27 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [4Screen Authentication](https://apis.io/security/4screen/4screen-authentication/)
-- [4Screen Domain Security](https://apis.io/security/4screen/4screen-domain-security/)
-- [4Screen Vulnerability Disclosure](https://apis.io/security/4screen/4screen-vulnerability-disclosure/)
+- [4.screen Authentication](https://apis.io/security/4screen/4screen-authentication/)
+- [4.screen Domain Security](https://apis.io/security/4screen/4screen-domain-security/)
+- [4.screen Vulnerability Disclosure](https://apis.io/security/4screen/4screen-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [4Screen Scopes](https://apis.io/scopes/4screen/4screen-scopes/)
+- [4.screen Scopes](https://apis.io/scopes/4screen/4screen-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [4Screen Plans Pricing](https://apis.io/plans/4screen/4screen-plans-pricing/)
+- [4.screen Plans Pricing](https://apis.io/plans/4screen/4screen-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [4Screen Rate Limits](https://apis.io/rate-limits/4screen/4screen-rate-limits/)
+- [4.screen Rate Limits](https://apis.io/rate-limits/4screen/4screen-rate-limits/)
 
 ## Where to find this API
 
@@ -121,18 +121,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 24.2** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 26.7** — thin · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
+| Discoverability | 76.8 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 13.2 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 21.1 |
+| Access clarity | 27.7 |
 
-**Agent readiness 20.5** — agent-aware
+**Agent readiness 20.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -155,6 +155,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
 
